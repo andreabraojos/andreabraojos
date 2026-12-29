@@ -592,7 +592,7 @@ p {
 .formulario input[type="radio"]:hover,
 .formulario input[type="checkbox"]:hover {
   outline: 1px solid var(--color-primario-hover);
-  outline-offset: 2px;
+  outline-offset: 0.125rem;
 }
 
 .formulario input:not([type="radio"]):not([type="checkbox"]):user-invalid,
