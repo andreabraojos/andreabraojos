@@ -26,7 +26,10 @@ Portfolio personal desarrollado en HTML5 y CSS para la asignatura Desarrollo de 
 
 HTML semántico, navegación con teclado, enlace para saltar al contenido, imágenes con dimensiones declaradas y carga diferida donde corresponde, portada WebP con respaldo PNG y metadatos para buscadores y redes sociales.
 
-Esta entrega utiliza una única hoja de estilos propia, `css/style.css`, enlazada desde las cuatro páginas. No utiliza JavaScript ni frameworks. El formulario ofrece validación nativa del navegador; no hay un servidor de recepción de mensajes.
+JavaScript carga seis proyectos desde `data/proyectos.json` y genera las tarjetas.
+Los filtros por tecnología actualizan las tarjetas y el contador.
+El tema claro u oscuro se conserva al recargar y al cambiar de página.
+El formulario muestra errores al salir del campo y al enviar, sin enviar datos a un servidor.
 
 ## Estilos
 

@@ -15,8 +15,22 @@
   --espacio-anclas: 20rem;
   --color-error: #b42318;
   --color-fondo-error: #fff1f0;
-  color-scheme: light dark;
+  color-scheme: light;
 }
+
+:root.oscuro {
+    --color-fondo: #0f172a;
+    --color-texto: #e2e8f0;
+    --color-primario: #93c5fd;
+    --color-primario-hover: #bfdbfe;
+    --color-acento: #fbbf24;
+    --color-superficie: #1e293b;
+    --color-borde: #64748b;
+    --color-sombra: #0000004d;
+    --color-error: #fda4af;
+    --color-fondo-error: #451a23;
+    color-scheme: dark;
+  }
 
 /* ===== 2. Base y punto de partida ===== */
 
@@ -753,6 +767,33 @@ p {
   box-sizing: border-box;
 }
 
+#filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#filtros button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 0.75rem;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+#filtros button[aria-pressed="true"] {
+  color: white;
+  background: #22439e;
+  border-color: #22439e;
+}
+
+#filtros button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 /* ===== 5. Responsive y preferencias ===== */
 
 @media (min-width: 48rem) {
@@ -780,7 +821,7 @@ p {
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not(.claro) {
     --color-fondo: #0f172a;
     --color-texto: #e2e8f0;
     --color-primario: #93c5fd;
@@ -791,6 +832,7 @@ p {
     --color-sombra: #0000004d;
     --color-error: #fda4af;
     --color-fondo-error: #451a23;
+    color-scheme: dark;
   }
 }
 

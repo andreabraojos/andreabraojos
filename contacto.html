@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 
 <body>
@@ -47,28 +48,30 @@
           <li><a href="sobre-mi.html">Sobre mí</a></li>
         </ul>
       </nav>
+      <button id="btn-tema" type="button" aria-pressed="false">Modo oscuro</button>
     </div>
   </header>
 
   <main id="contenido" class="contenedor contenido-principal" tabindex="-1">
-    <form class="formulario" method="post" action="#">
+    <form id="form-contacto" class="formulario" method="post" action="#" novalidate>
       <fieldset>
         <legend>Tus datos</legend>
 
         <p>
           <label for="nombre">Nombre (obligatorio)</label>
-          <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="60" autocomplete="name">
+          <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="60" autocomplete="name"
+            aria-describedby="error-nombre">
         </p>
+        <p id="error-nombre" class="mensaje-error" aria-live="polite"></p>
 
         <p>
           <label for="email">Email (obligatorio)</label>
-          <input type="email" id="email" name="email" required autocomplete="email">
+          <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="error-email">
         </p>
+        <p id="error-email" class="mensaje-error" aria-live="polite"></p>
 
         <p>
-          <label for="empresa">
-            Empresa u organización (opcional)
-          </label>
+          <label for="empresa">Empresa u organización (opcional)</label>
           <input type="text" id="empresa" name="empresa" autocomplete="organization">
         </p>
       </fieldset>
@@ -77,39 +80,32 @@
         <legend>Tu proyecto</legend>
 
         <p>
-          <label for="tipo-proyecto">
-            Tipo de proyecto (obligatorio)
-          </label>
-          <select id="tipo-proyecto" name="tipo-proyecto" required>
+          <label for="tipo-proyecto">Tipo de proyecto (obligatorio)</label>
+          <select id="tipo-proyecto" name="tipo-proyecto" required aria-describedby="error-tipo-proyecto">
             <option value="">Elige un tipo</option>
-
             <optgroup label="Web">
               <option value="pagina-web">Página web</option>
             </optgroup>
-
             <optgroup label="App">
               <option value="aplicacion">Aplicación</option>
             </optgroup>
-
             <optgroup label="Otro">
               <option value="otro">Otro proyecto</option>
             </optgroup>
           </select>
         </p>
+        <p id="error-tipo-proyecto" class="mensaje-error" aria-live="polite"></p>
 
         <div role="group" aria-labelledby="modalidad-titulo">
           <p id="modalidad-titulo">Modalidad</p>
-
           <p>
             <input type="radio" id="modalidad-remoto" name="modalidad" value="remoto" checked>
             <label for="modalidad-remoto">Remoto</label>
           </p>
-
           <p>
             <input type="radio" id="modalidad-presencial" name="modalidad" value="presencial">
             <label for="modalidad-presencial">Presencial</label>
           </p>
-
           <p>
             <input type="radio" id="modalidad-hibrido" name="modalidad" value="hibrido">
             <label for="modalidad-hibrido">Híbrido</label>
@@ -117,20 +113,15 @@
         </div>
 
         <div role="group" aria-labelledby="servicios-titulo">
-          <p id="servicios-titulo">
-            Servicios (puedes elegir varios)
-          </p>
-
+          <p id="servicios-titulo">Servicios (puedes elegir varios)</p>
           <p>
             <input type="checkbox" id="servicio-diseno" name="servicios" value="diseno">
             <label for="servicio-diseno">Diseño</label>
           </p>
-
           <p>
             <input type="checkbox" id="servicio-frontend" name="servicios" value="frontend">
             <label for="servicio-frontend">Front-end</label>
           </p>
-
           <p>
             <input type="checkbox" id="servicio-backend" name="servicios" value="backend">
             <label for="servicio-backend">Back-end</label>
@@ -138,22 +129,19 @@
         </div>
 
         <p>
-          <label for="fecha-inicio">
-            Fecha de inicio (obligatorio)
-          </label>
-          <input type="date" id="fecha-inicio" name="fecha-inicio" required min="2026-10-15">
+          <label for="fecha-inicio">Fecha de inicio (obligatorio)</label>
+          <input type="date" id="fecha-inicio" name="fecha-inicio" required min="2026-10-15"
+            aria-describedby="error-fecha-inicio">
         </p>
+        <p id="error-fecha-inicio" class="mensaje-error" aria-live="polite"></p>
 
         <p>
           <label for="mensaje">Mensaje (obligatorio)</label>
           <textarea id="mensaje" name="mensaje" required maxlength="500" rows="5"
-            aria-describedby="ayuda-mensaje"></textarea>
+            aria-describedby="ayuda-mensaje error-mensaje"></textarea>
         </p>
-
-        <p id="ayuda-mensaje">
-          Cuéntame qué necesitas y para cuándo.
-          Máximo 500 caracteres.
-        </p>
+        <p id="error-mensaje" class="mensaje-error" aria-live="polite"></p>
+        <p id="ayuda-mensaje">Cuéntame qué necesitas y para cuándo. Máximo 500 caracteres.</p>
       </fieldset>
 
       <fieldset>
@@ -161,12 +149,10 @@
 
         <div role="group" aria-labelledby="respuesta-titulo">
           <p id="respuesta-titulo">Preferencia de respuesta</p>
-
           <p>
             <input type="radio" id="respuesta-email" name="respuesta" value="email" checked>
             <label for="respuesta-email">Email</label>
           </p>
-
           <p>
             <input type="radio" id="respuesta-telefono" name="respuesta" value="telefono">
             <label for="respuesta-telefono">Teléfono</label>
@@ -177,20 +163,19 @@
           <label for="telefono">Teléfono (opcional)</label>
           <input type="tel" id="telefono" name="telefono" autocomplete="tel" pattern="[6-9][0-9]{8}"
             title="Nueve cifras, sin espacios ni prefijos, empezando por 6, 7, 8 o 9."
-            aria-describedby="ayuda-telefono">
+            aria-describedby="ayuda-telefono error-telefono">
         </p>
-
+        <p id="error-telefono" class="mensaje-error" aria-live="polite"></p>
         <p id="ayuda-telefono">
-          Introduce nueve cifras, sin espacios ni prefijo +34,
-          empezando por 6, 7, 8 o 9.
+          Introduce nueve cifras, sin espacios ni prefijo +34, empezando por 6, 7, 8 o 9.
         </p>
 
         <p>
-          <input type="checkbox" id="privacidad" name="privacidad" value="aceptada" required>
-          <label for="privacidad">
-            Acepto la política de privacidad (obligatorio)
-          </label>
+          <input type="checkbox" id="privacidad" name="privacidad" value="aceptada" required
+            aria-describedby="error-privacidad">
+          <label for="privacidad">Acepto la política de privacidad (obligatorio)</label>
         </p>
+        <p id="error-privacidad" class="mensaje-error" aria-live="polite"></p>
       </fieldset>
 
       <button type="submit">Enviar mensaje</button>

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "presentacion",
+    "categoria": "web",
+    "titulo": "Mi primera web de presentación",
+    "anio": 2026,
+    "tec": [
+      "html"
+    ],
+    "destacado": false,
+    "enlace": "img/proyecto-presentacion.png",
+    "descripcion": "Práctica introductoria con una página de presentación y otra sobre mí, enlazadas entre sí. He practicado el uso de títulos, párrafos, listas y enlaces relativos.",
+    "imagen": {
+      "src": "img/proyecto-presentacion.png",
+      "alt": "Primera página web de presentación de Andrea Braojos en HTML",
+      "ancho": 600,
+      "alto": 154,
+      "pie": "Primera práctica de HTML: presentación personal.",
+      "marco": "marco-presentacion"
+    }
+  },
+  {
+    "id": "semantica",
+    "categoria": "web",
+    "titulo": "Reestructuración semántica de una web.",
+    "anio": 2026,
+    "tec": [
+      "html"
+    ],
+    "destacado": false,
+    "enlace": "img/proyecto-semantica.png",
+    "descripcion": "Reestructuré el HTML de una página de empresa ficticia utilizando etiquetas semánticas. He practicado cómo distinguir la cabecera, la navegación, las secciones, los artículos y el pie de página.",
+    "imagen": {
+      "src": "img/proyecto-semantica.png",
+      "alt": "Página de la práctica de HTML semántico de TechCorpDivs",
+      "ancho": 600,
+      "alto": 353,
+      "pie": "Práctica de reestructuración de una página con HTML5 semántico."
+    }
+  },
+  {
+    "id": "athena",
+    "categoria": "programacion",
+    "titulo": "Athena V1",
+    "anio": 2026,
+    "tec": [
+      "python",
+      "ollama"
+    ],
+    "destacado": true,
+    "enCurso": true,
+    "enlace": "https://github.com/andreabraojos/athena",
+    "textoEnlace": "Ver el repositorio de Athena en GitHub",
+    "descripcion": "Proyecto personal de un asistente en Python que permite guardar recuerdos y gestionar tareas desde la terminal. Participé en su diseño, programación, pruebas y revisión. Con este proyecto he practicado el diseño, la programación, las pruebas y la revisión de código.",
+    "imagen": {
+      "src": "img/proyecto-athena.png",
+      "alt": "Athena iniciándose y respondiendo al comando salir en la terminal",
+      "ancho": 600,
+      "alto": 121,
+      "pie": "Inicio y cierre de Athena en la terminal.",
+      "marco": "marco-terminal"
+    }
+  },
+  {
+    "id": "despensa",
+    "categoria": "programacion",
+    "titulo": "La Despensa",
+    "anio": 2023,
+    "tec": [
+      "java",
+      "mysql"
+    ],
+    "destacado": false,
+    "enlace": "img/proyecto-despensa.png",
+    "descripcion": "Proyecto individual en Java para añadir alimentos, consultar existencias y controlar caducidades. Aprendí a organizar el programa en clases y objetos y a manejar colecciones de alimentos.",
+    "imagen": {
+      "src": "img/proyecto-despensa.png",
+      "alt": "Diseño inicial de clases de La Despensa",
+      "ancho": 600,
+      "alto": 315,
+      "pie": "Diseño inicial de clases de La Despensa."
+    }
+  },
+  {
+    "id": "epanet",
+    "categoria": "universidad",
+    "titulo": "EPANET",
+    "anio": 2024,
+    "tec": [
+      "python",
+      "html",
+      "css",
+      "js"
+    ],
+    "destacado": true,
+    "anchoCompleto": true,
+    "enlace": "img/proyecto-epanet.png",
+    "descripcion": "Proyecto universitario en colaboración con HPE para analizar y predecir la demanda eléctrica en España. Desarrollé la página web y participé en otras tareas del equipo. Aprendí a presentar datos y predicciones mediante una interfaz web.",
+    "imagen": {
+      "src": "img/proyecto-epanet.png",
+      "alt": "Gráfico de la demanda eléctrica media por mes",
+      "ancho": 600,
+      "alto": 339,
+      "pie": "Promedio de demanda eléctrica real por mes en EPANET."
+    }
+  },
+  {
+    "id": "accidentalidad",
+    "categoria": "universidad",
+    "titulo": "Análisis de accidentalidad en Madrid",
+    "anio": 2023,
+    "tec": [
+      "python",
+      "jupyter",
+      "pandas"
+    ],
+    "destacado": true,
+    "enlace": "img/proyecto-accidentalidad.png",
+    "descripcion": "Proyecto universitario en colaboración con HPE sobre accidentalidad en Madrid. Participé en la limpieza y preparación de datos con Python y Jupyter Notebook. Aprendí a preparar datos reales para su análisis, detectar valores faltantes y eliminar registros duplicados.",
+    "imagen": {
+      "src": "img/proyecto-accidentalidad.png",
+      "alt": "Gráfico del número de accidentes por hora del día en Madrid",
+      "ancho": 600,
+      "alto": 320,
+      "pie": "Número de accidentes por hora del día."
+    }
+  }
+]
