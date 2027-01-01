@@ -621,6 +621,19 @@ p {
   box-shadow: 0 0 0 2px var(--color-error);
 }
 
+/* Reserva espacio para que corregir un campo no desplace el siguiente control. */
+.formulario .mensaje-error {
+  min-block-size: 1.6em;
+  margin: 0;
+  color: var(--color-error);
+  font-size: 0.875rem;
+}
+
+.formulario #error-email,
+.formulario #error-telefono {
+  min-block-size: 3.2em;
+}
+
 .formulario input,
 .formulario select,
 .formulario textarea,

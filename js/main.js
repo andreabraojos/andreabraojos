@@ -1,3 +1,4 @@
+// Estado y configuración del portfolio.
 const categorias = [
   { id: "web", titulo: "Desarrollo web" },
   { id: "programacion", titulo: "Programación e IA" },
@@ -11,18 +12,19 @@ const nombresTecnologias = {
 };
 
 let proyectos = [];
+const preferenciaSistema = window.matchMedia("(prefers-color-scheme: dark)");
+const claveTema = "portfolio-tema";
 
+// Referencias al DOM. Algunas solo existen en una página.
 const listaProyectos = document.querySelector("#lista-proyectos");
 const filtros = document.querySelector("#filtros");
 const contador = document.querySelector("#contador");
 const aviso = document.querySelector("#aviso");
 const raiz = document.documentElement;
 const btnTema = document.querySelector("#btn-tema");
-
 const formularioContacto = document.querySelector("#form-contacto");
-const preferenciaSistema = window.matchMedia("(prefers-color-scheme: dark)");
-const claveTema = "portfolio-tema";
 
+// Funciones para consultar los datos y actualizar la interfaz.
 function filtrarPorTecnologia(lista, tec) {
   return lista.filter((proyecto) => proyecto.tec.includes(tec));
 }
@@ -174,6 +176,7 @@ async function cargarProyectos() {
   }
 }
 
+// Eventos del tema, los filtros y el formulario.
 if (btnTema) {
   btnTema.addEventListener("click", () => {
     const oscuro = !raiz.classList.contains("oscuro");
@@ -199,10 +202,6 @@ if (filtros && listaProyectos) {
     pintarProyectos(visibles);
   });
 }
-
-
-
-
 if (formularioContacto) {
   const erroresPorCampo = {
     nombre: {
@@ -288,6 +287,7 @@ if (formularioContacto) {
   });
 }
 
+// Arranque: recuperar el tema y cargar los proyectos en su página.
 if (btnTema) {
   const temaGuardado = localStorage.getItem(claveTema);
   const oscuro = temaGuardado === null
