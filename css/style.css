@@ -741,10 +741,14 @@ p {
 }
 
 .formulario input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
   display: block;
   width: 100%;
   min-width: 0;
   max-width: 100%;
+  min-height: 3rem;
+  margin: 0;
   box-sizing: border-box;
 }
 
