@@ -740,6 +740,14 @@ p {
   margin-top: auto;
 }
 
+.formulario input[type="date"] {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 /* ===== 5. Responsive y preferencias ===== */
 
 @media (min-width: 48rem) {
